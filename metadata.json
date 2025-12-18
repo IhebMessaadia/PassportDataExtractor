@@ -1,0 +1,4 @@
+{
+  "name": "Passport Data Extractor",
+  "description": "An application to extract structured information from passport images from any country using AI. Upload an image to automatically parse fields like name, passport number, dates, and MRZ code."
+}
